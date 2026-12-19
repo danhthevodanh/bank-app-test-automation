@@ -13,5 +13,8 @@ trace.zip
 # Diagram PNG is regenerated locally; the SVG is committed for the README
 docs/images/*.png
 
+# Locust's raw per-run output (CSV/HTML); the SVG charts built from it are committed
+docs/loadtest/
+
 # OS
 .DS_Store

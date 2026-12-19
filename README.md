@@ -62,6 +62,7 @@ make smoke    # fast subset
 make api      # API only
 make ui       # UI only
 make serve    # run the demo bank at http://localhost:8000 to click around
+make loadtest # Locust load test against the same app (see "Load/performance testing" below)
 ```
 
 Requirements: Python 3.10+. The suite starts the app itself — no server to run
@@ -77,6 +78,49 @@ first.
 | Waiting | **Playwright auto-wait** | `time.sleep()` | Fixed sleeps are the main cause of flaky suites; auto-wait is both faster and stable. |
 | Known bugs | **`xfail` + bug report** | let them fail red, or delete the test | `xfail` keeps CI green while the defect stays tracked and visible; a deleted test hides the problem. |
 | Test isolation | **reset before each test** | shared state | Independent tests can run in any order and in parallel, and a failure points at one cause. |
+| Load testing tool | **Locust** | k6 | Python-native like the rest of the project (no second toolchain); k6 wins for JS-first teams or Grafana Cloud reporting. |
+
+## Load/performance testing (extension)
+
+Functional tests (above) prove the app behaves correctly for *one* user at a
+time. This extension asks a different question — does it stay correct and
+responsive under *many* concurrent users? — using **Locust**, driven against
+the same demo app and the same seeded accounts as the functional suite.
+
+![Load test workflow](docs/images/loadtest-workflow.svg)
+
+```bash
+make loadtest   # starts the app, resets it, runs Locust headless, builds charts
+```
+
+`loadtest/locustfile.py` defines one user type that logs in, then repeatedly
+checks accounts and transaction history (reads, weighted heaviest — the
+realistic mix for a banking app) and occasionally transfers money or pays a
+bill (writes). Transfer/bill-pay direction is randomized across the two
+seeded accounts so balances random-walk instead of one account draining to
+zero over a long run, which would turn "insufficient funds" into a
+test-design artifact rather than a real load signal.
+
+### Latest run (30 users, ramping at 5/s, 60s)
+
+![Throughput](docs/images/loadtest-throughput.svg)
+![Latency by endpoint](docs/images/loadtest-latency.svg)
+
+0 failures across ~1,500 requests; p99 latency stays under 20ms for every
+endpoint at this concurrency, on a single-process `uvicorn` instance with an
+in-memory store — i.e. this finds the app's *architectural* ceiling (one
+Python process, one event loop, no connection pool to saturate), not a
+production capacity number. `/api/login` shows the highest p99 (~17ms) of
+any endpoint, consistent with it being the one call every simulated user
+makes exactly once (small sample, so one slow cold-start request moves the
+tail more than it would with thousands of samples).
+
+**Why Locust, not k6:** the rest of this project is Python end to end
+(FastAPI, pytest, the API client) — Locust scripts are Python, so the load
+test reuses the same mental model and could reuse fixtures if needed; k6
+would add a second language and toolchain for a project this size. k6 remains
+the stronger choice for a team that is JS-first or wants its CI to produce
+the Grafana-native dashboards k6 Cloud offers.
 
 ## Project layout
 
@@ -88,10 +132,12 @@ bank-app-test-automation/
 ├── tests/
 │   ├── api/             # API tests (httpx)
 │   └── ui/              # UI tests (Playwright)
+├── loadtest/            # Locust load test: locustfile, runner, chart builder
 ├── docs/
 │   ├── test-plan.md     # scope, approach, entry/exit criteria, risks
 │   ├── test-cases.md    # test cases + traceability to bugs
-│   └── bug-reports/     # BUG-001..003 with repro steps
+│   ├── bug-reports/     # BUG-001..003 with repro steps
+│   └── loadtest/        # Locust's raw CSV/HTML output (gitignored, regenerated)
 ├── conftest.py          # fixtures: app server, reset, api client, base_url
 └── .github/workflows/   # CI: install browser, run suite, save traces on failure
 ```
@@ -107,7 +153,11 @@ for the full matrix and the bug traceability.
 
 GitHub Actions installs the Playwright browser, runs the whole suite on every
 push, and uploads Playwright **traces and screenshots on failure** as an
-artifact, so a red run can be debugged from the Actions tab.
+artifact, so a red run can be debugged from the Actions tab. The load test
+(above) runs in a separate, **manually-triggered** workflow
+(`.github/workflows/loadtest.yml`) rather than on every push — timing results
+on a shared CI runner are noisy, so it's an on-demand check, not a pass/fail
+gate on commits.
 
 ## Licence
 

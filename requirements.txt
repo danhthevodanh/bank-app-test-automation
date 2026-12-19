@@ -10,3 +10,6 @@ pytest-playwright>=0.5
 
 # Diagram generation (docs only)
 matplotlib>=3.9
+
+# Load/performance testing (loadtest/, docs only)
+locust>=2.28

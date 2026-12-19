@@ -1,0 +1,48 @@
+name: loadtest
+
+# Manual only (workflow_dispatch), not on every push: load test timing is
+# noisy on shared CI runners, and the point is a repeatable on-demand check,
+# not a pass/fail gate on every commit (functional correctness is ci.yml's job).
+on:
+  workflow_dispatch:
+    inputs:
+      users:
+        description: "Concurrent users"
+        default: "30"
+      run_time:
+        description: "Run duration (e.g. 60s)"
+        default: "60s"
+
+jobs:
+  loadtest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Locust (headless)
+        run: >
+          python loadtest/run_loadtest.py
+          --users "${{ github.event.inputs.users }}"
+          --spawn-rate 5
+          --run-time "${{ github.event.inputs.run_time }}"
+
+      - name: Build charts from results
+        run: python loadtest/build_charts.py
+
+      - name: Upload load test report + charts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: loadtest-report
+          path: |
+            docs/loadtest/
+            docs/images/loadtest-*.svg
+          if-no-files-found: ignore

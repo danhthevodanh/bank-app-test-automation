@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="828pt" height="388.8pt" viewBox="0 0 828 388.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt} text{font-family: 'Inter', 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle} .t{font-weight: 700; font-size: 11px; fill: #0f172a} .s{font-size: 8.5px; fill: #475569}</style>
+ </defs>
+ <path d="M 0 388.8 L 828 388.8 L 828 0 L 0 0 z" style="fill: #ffffff"/>
+ <g style="stroke-width: 1.6; stroke-linejoin: miter">
+  <path d="M 36.043826 216.16 L 181.897043 216.16 Q 187.506783 216.16 187.506783 210.72 L 187.506783 103.28 Q 187.506783 97.84 181.897043 97.84 L 36.043826 97.84 Q 30.434087 97.84 30.434087 103.28 L 30.434087 210.72 Q 30.434087 216.16 36.043826 216.16 z" style="fill: #ffffff; stroke: #475569"/>
+  <path d="M 218.360348 216.16 L 364.213565 216.16 Q 369.823304 216.16 369.823304 210.72 L 369.823304 103.28 Q 369.823304 97.84 364.213565 97.84 L 218.360348 97.84 Q 212.750609 97.84 212.750609 103.28 L 212.750609 210.72 Q 212.750609 216.16 218.360348 216.16 z" style="fill: #ffffff; stroke: #2563eb"/>
+  <path d="M 400.67687 216.16 L 546.530087 216.16 Q 552.139826 216.16 552.139826 210.72 L 552.139826 103.28 Q 552.139826 97.84 546.530087 97.84 L 400.67687 97.84 Q 395.06713 97.84 395.06713 103.28 L 395.06713 210.72 Q 395.06713 216.16 400.67687 216.16 z" style="fill: #ffffff; stroke: #059669"/>
+  <path d="M 604.029913 154.96 L 791.956174 154.96 Q 797.565913 154.96 797.565913 149.52 L 797.565913 55.68 Q 797.565913 50.24 791.956174 50.24 L 604.029913 50.24 Q 598.420174 50.24 598.420174 55.68 L 598.420174 149.52 Q 598.420174 154.96 604.029913 154.96 z" style="fill: #eef2ff; stroke: #b7791f"/>
+  <path d="M 604.029913 290.96 L 791.956174 290.96 Q 797.565913 290.96 797.565913 285.52 L 797.565913 191.68 Q 797.565913 186.24 791.956174 186.24 L 604.029913 186.24 Q 598.420174 186.24 598.420174 191.68 L 598.420174 285.52 Q 598.420174 290.96 604.029913 290.96 z" style="fill: #eef2ff; stroke: #475569"/>
+  <path d="M 358.603826 372.56 L 560.554435 372.56 Q 566.164174 372.56 566.164174 367.12 L 566.164174 307.28 Q 566.164174 301.84 560.554435 301.84 L 358.603826 301.84 Q 352.994087 301.84 352.994087 307.28 L 352.994087 367.12 Q 352.994087 372.56 358.603826 372.56 z" style="fill: #eef2ff; stroke: #b7791f"/>
+ </g>
+ <g style="stroke-width: 1.4; stroke-linecap: round">
+  <path d="M 188.107337 157 L 210.587949 157" style="fill: none; stroke: #475569"/>
+  <path d="M 205.387949 154.4 L 210.587949 157 L 205.387949 159.6 z" style="fill: #475569; stroke: #475569"/>
+  <path d="M 370.423859 157 L 392.90447 157" style="fill: none; stroke: #2563eb"/>
+  <path d="M 387.70447 154.4 L 392.90447 157 L 387.70447 159.6 z" style="fill: #2563eb; stroke: #2563eb"/>
+  <path d="M 552.2743 145.52251 L 597.083674 108.276623" style="fill: none; stroke: #059669"/>
+  <path d="M 591.422776 109.601098 L 597.083674 108.276623 L 594.746715 113.600026 z" style="fill: #059669; stroke: #059669"/>
+  <path d="M 551.9073 168.820728 L 597.733757 232.306218" style="fill: none; stroke: #059669"/>
+  <path d="M 596.798408 226.568176 L 597.733757 232.306218 L 592.582114 229.611672 z" style="fill: #059669; stroke: #059669"/>
+  <path d="M 599.466843 135.166507 L 565.396781 323.489785" style="fill: none; stroke: #b7791f"/>
+  <path d="M 568.880968 318.835708 L 565.396781 323.489785 L 563.764031 317.909989 z" style="fill: #b7791f; stroke: #b7791f"/>
+ </g>
+ <text class="t" x="108.970435" y="127.53625">run_loadtest.py</text>
+ <text class="s" x="108.970435" y="148.234375">spawns uvicorn</text>
+ <text class="s" x="108.970435" y="168.634375">waits /api/health</text>
+ <text class="s" x="108.970435" y="189.034375">POST /_test/reset</text>
+ <text class="t" x="291.286957" y="127.53625">Locust</text>
+ <text class="s" x="291.286957" y="148.234375">locustfile.py</text>
+ <text class="s" x="291.286957" y="168.634375">weighted tasks:</text>
+ <text class="s" x="291.286957" y="189.034375">accounts/txns/transfer/billpay</text>
+ <text class="t" x="473.603478" y="127.53625">demo bank app</text>
+ <text class="s" x="473.603478" y="148.234375">same FastAPI app</text>
+ <text class="s" x="473.603478" y="168.634375">as functional tests</text>
+ <text class="s" x="473.603478" y="189.034375">(Project 2)</text>
+ <text class="t" x="697.993043" y="79.93625">stats_*.csv</text>
+ <text class="s" x="697.993043" y="100.634375">per-second history</text>
+ <text class="s" x="697.993043" y="121.034375">+ per-endpoint</text>
+ <text class="s" x="697.993043" y="141.434375">percentiles</text>
+ <text class="t" x="697.993043" y="215.93625">report.html</text>
+ <text class="s" x="697.993043" y="236.634375">Locust's own</text>
+ <text class="s" x="697.993043" y="257.034375">interactive report</text>
+ <text class="s" x="697.993043" y="277.434375">(not embeddable)</text>
+ <text class="t" x="459.57913" y="331.53625">build_charts.py</text>
+ <text class="s" x="459.57913" y="352.234375">reads stats_*.csv →</text>
+ <text class="s" x="459.57913" y="372.634375">docs/images/loadtest-*.svg</text>
+</svg>

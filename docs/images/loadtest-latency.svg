@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="302.4pt" viewBox="0 0 576 302.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt} text{font-family: 'Inter', 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif}</style>
+ </defs>
+ <g id="figure_1">
+  <path d="M 0 302.4 L 576 302.4 L 576 0 L 0 0 z" style="fill: #ffffff"/>
+  <g id="axes_1">
+   <path d="M 44.429609 246.068984 L 565.2 246.068984 L 565.2 28.425 L 44.429609 28.425 z" style="fill: #ffffff"/>
+   <g clip-path="url(#p2d57670120)">
+    <path d="M 68.100991 246.068984 L 93.018234 246.068984 L 93.018234 221.683104 L 68.100991 221.683104 z" style="fill: #2f855a"/>
+    <path d="M 167.769965 246.068984 L 192.687209 246.068984 L 192.687209 221.683104 L 167.769965 221.683104 z" style="fill: #2f855a"/>
+    <path d="M 267.438939 246.068984 L 292.356183 246.068984 L 292.356183 185.104283 L 267.438939 185.104283 z" style="fill: #2f855a"/>
+    <path d="M 367.107914 246.068984 L 392.025157 246.068984 L 392.025157 209.490163 L 367.107914 209.490163 z" style="fill: #2f855a"/>
+    <path d="M 466.776888 246.068984 L 491.694131 246.068984 L 491.694131 221.683104 L 466.776888 221.683104 z" style="fill: #2f855a"/>
+    <path d="M 93.018234 246.068984 L 117.935478 246.068984 L 117.935478 197.297223 L 93.018234 197.297223 z" style="fill: #2b6cb0"/>
+    <path d="M 192.687209 246.068984 L 217.604452 246.068984 L 217.604452 209.490163 L 192.687209 209.490163 z" style="fill: #2b6cb0"/>
+    <path d="M 292.356183 246.068984 L 317.273426 246.068984 L 317.273426 160.718402 L 292.356183 160.718402 z" style="fill: #2b6cb0"/>
+    <path d="M 392.025157 246.068984 L 416.942401 246.068984 L 416.942401 172.911342 L 392.025157 172.911342 z" style="fill: #2b6cb0"/>
+    <path d="M 491.694131 246.068984 L 516.611375 246.068984 L 516.611375 209.490163 L 491.694131 209.490163 z" style="fill: #2b6cb0"/>
+    <path d="M 117.935478 246.068984 L 142.852721 246.068984 L 142.852721 185.104283 L 117.935478 185.104283 z" style="fill: #b7791f"/>
+    <path d="M 217.604452 246.068984 L 242.521696 246.068984 L 242.521696 197.297223 L 217.604452 197.297223 z" style="fill: #b7791f"/>
+    <path d="M 317.273426 246.068984 L 342.19067 246.068984 L 342.19067 38.788999 L 317.273426 38.788999 z" style="fill: #b7791f"/>
+    <path d="M 416.942401 246.068984 L 441.859644 246.068984 L 441.859644 160.718402 L 416.942401 160.718402 z" style="fill: #b7791f"/>
+    <path d="M 516.611375 246.068984 L 541.528619 246.068984 L 541.528619 209.490163 L 516.611375 209.490163 z" style="fill: #b7791f"/>
+   </g>
+   <g style="stroke: #000000; stroke-width: 0.8">
+    <path d="M 105.476856 246.068984 v 3.5 M 205.14583 246.068984 v 3.5 M 304.814805 246.068984 v 3.5 M 404.483779 246.068984 v 3.5 M 504.152753 246.068984 v 3.5"/>
+    <path d="M 44.429609 246.068984 h -3.5 M 44.429609 221.683104 h -3.5 M 44.429609 197.297223 h -3.5 M 44.429609 172.911342 h -3.5 M 44.429609 148.525462 h -3.5 M 44.429609 124.139581 h -3.5 M 44.429609 99.753701 h -3.5 M 44.429609 75.36782 h -3.5 M 44.429609 50.98194 h -3.5"/>
+   </g>
+   <g style="font-size: 10px">
+    <text transform="translate(43.874309 284.293478) rotate(-20)">/api/accounts</text>
+    <text transform="translate(155.393689 279.980283) rotate(-20)">/api/billpay</text>
+    <text transform="translate(262.409884 277.306113) rotate(-20)">/api/login</text>
+    <text transform="translate(329.038385 289.331862) rotate(-20)">/api/transactions</text>
+    <text transform="translate(448.630311 282.080501) rotate(-20)">/api/transfer</text>
+    <g style="text-anchor: end">
+     <text x="37.429609" y="250.912734">0</text>
+     <text x="37.429609" y="226.526854">2</text>
+     <text x="37.429609" y="202.140973">4</text>
+     <text x="37.429609" y="177.755092">6</text>
+     <text x="37.429609" y="153.369212">8</text>
+     <text x="37.429609" y="128.983331">10</text>
+     <text x="37.429609" y="104.597451">12</text>
+     <text x="37.429609" y="80.21157">14</text>
+     <text x="37.429609" y="55.82569">16</text>
+    </g>
+    <text style="text-anchor: middle" x="20.490938" y="137.246992" transform="rotate(-90 20.490938 137.246992)">response time (ms)</text>
+   </g>
+   <path d="M 44.429609 246.068984 L 44.429609 28.425 L 565.2 28.425 L 565.2 246.068984 z" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   <text style="font-size: 12px; text-anchor: middle" x="304.814805" y="22.425">Latency by endpoint (p50 / p95 / p99)</text>
+   <g id="legend_1">
+    <path d="M 507.673437 87.723828 L 558.2 87.723828 Q 560.2 87.723828 560.2 85.723828 L 560.2 35.425 Q 560.2 33.425 558.2 33.425 L 507.673437 33.425 Q 505.673437 33.425 505.673437 35.425 L 505.673437 85.723828 Q 505.673437 87.723828 507.673437 87.723828 z" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    <path d="M 509.673437 47.1125 L 529.673437 47.1125 L 529.673437 40.1125 L 509.673437 40.1125 z" style="fill: #2f855a"/>
+    <path d="M 509.673437 64.212109 L 529.673437 64.212109 L 529.673437 57.212109 L 509.673437 57.212109 z" style="fill: #2b6cb0"/>
+    <path d="M 509.673437 81.311719 L 529.673437 81.311719 L 529.673437 74.311719 L 509.673437 74.311719 z" style="fill: #b7791f"/>
+    <g style="font-size: 10px">
+     <text x="537.673437" y="47.1125">p50</text>
+     <text x="537.673437" y="64.212109">p95</text>
+     <text x="537.673437" y="81.311719">p99</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2d57670120">
+   <rect x="44.429609" y="28.425" width="520.770391" height="217.643984"/>
+  </clipPath>
+ </defs>
+</svg>

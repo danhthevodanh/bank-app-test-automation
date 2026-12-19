@@ -1,0 +1,12 @@
+# System under test (the demo bank app)
+fastapi>=0.110
+uvicorn>=0.29
+jinja2>=3.1
+
+# Test stack
+httpx>=0.27
+pytest>=8.0
+pytest-playwright>=0.5
+
+# Diagram generation (docs only)
+matplotlib>=3.9

@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Bill Pay — Demo Bank{% endblock %}
+{% block content %}
+<h1>Pay a bill</h1>
+{% if done %}<p class="success" id="success-msg">Payment sent.</p>{% endif %}
+{% if error %}<p class="error" id="error-msg">{{ error }}</p>{% endif %}
+<form method="post" action="/billpay">
+  <label for="from-account">From account</label>
+  <select id="from-account" name="from_account">
+    {% for a in accounts %}<option value="{{ a.account_id }}">{{ a.account_id }} ({{ a.acc_type }}) — {{ cents(a.balance_cents) }}</option>{% endfor %}
+  </select>
+  <label for="payee">Payee name</label>
+  <input id="payee" name="payee" type="text">
+  <label for="amount">Amount (USD)</label>
+  <input id="amount" name="amount" type="text" inputmode="decimal">
+  <p><button id="pay-btn" type="submit">Pay</button></p>
+</form>
+{% endblock %}

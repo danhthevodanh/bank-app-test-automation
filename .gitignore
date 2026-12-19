@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Playwright / test output
+test-results/
+playwright-report/
+trace.zip
+
+# Diagram PNG is regenerated locally; the SVG is committed for the README
+docs/images/*.png
+
+# OS
+.DS_Store

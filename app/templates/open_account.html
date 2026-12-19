@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Open account — Demo Bank{% endblock %}
+{% block content %}
+<h1>Open a new account</h1>
+{% if opened %}<p class="success" id="opened-msg">Account opened: <span id="opened-id">{{ opened }}</span></p>{% endif %}
+{% if error %}<p class="error" id="error-msg">{{ error }}</p>{% endif %}
+<form method="post" action="/open-account">
+  <label for="acc-type">Account type</label>
+  <select id="acc-type" name="acc_type">
+    <option value="CHECKING">CHECKING</option>
+    <option value="SAVINGS">SAVINGS</option>
+  </select>
+  <label for="initial-balance">Initial deposit (USD)</label>
+  <input id="initial-balance" name="initial_balance" type="text" inputmode="decimal" value="0">
+  <p><button id="open-btn" type="submit">Open account</button></p>
+</form>
+{% endblock %}

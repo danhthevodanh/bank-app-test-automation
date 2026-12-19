@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Log in — Demo Bank{% endblock %}
+{% block content %}
+<h1>Log in</h1>
+{% if error %}<p class="error" id="error-msg">{{ error }}</p>{% endif %}
+<form method="post" action="/login">
+  <label for="username">Username</label>
+  <input id="username" name="username" type="text" autocomplete="username">
+  <label for="password">Password</label>
+  <input id="password" name="password" type="password" autocomplete="current-password">
+  <p><button id="login-btn" type="submit">Log in</button></p>
+</form>
+<p style="color:#64748b">Demo users: <code>john / demo123</code>, <code>jane / demo123</code></p>
+{% endblock %}

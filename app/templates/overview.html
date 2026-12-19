@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Accounts — Demo Bank{% endblock %}
+{% block content %}
+<h1 id="welcome">Welcome, {{ name }}</h1>
+<table id="accounts-table">
+  <thead>
+    <tr><th>Account</th><th>Type</th><th>Balance (USD)</th></tr>
+  </thead>
+  <tbody>
+    {% for a in accounts %}
+    <tr data-account-id="{{ a.account_id }}">
+      <td class="acc-id">{{ a.account_id }}</td>
+      <td class="acc-type">{{ a.acc_type }}</td>
+      <td class="acc-balance">{{ cents(a.balance_cents) }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

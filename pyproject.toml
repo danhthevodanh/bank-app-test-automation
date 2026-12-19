@@ -1,0 +1,16 @@
+[project]
+name = "bank-app-test-automation"
+version = "1.0.0"
+description = "UI + API test automation for a demo banking app (Playwright + pytest, Page Object Model)."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "smoke: a small, fast subset that proves the core flows work",
+    "regression: the full suite",
+    "ui: browser tests driven by Playwright",
+    "api: HTTP API tests driven by httpx",
+]
